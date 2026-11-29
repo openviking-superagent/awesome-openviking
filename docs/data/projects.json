@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "projects": [
     {
       "id": "dsh-openviking-expand",
@@ -44,6 +44,27 @@
       ],
       "maintainer": "JamCh01",
       "image": "images/projects/agy-openviking.png"
+    },
+    {
+      "id": "openviking-app-android",
+      "name": "OpenViking Appliance for Android",
+      "repository": "markwhen/openviking_app_android",
+      "url": "https://github.com/markwhen/openviking_app_android",
+      "category": "community",
+      "description": "Turn an idle Android phone into an always-on OpenViking host: the app runs the official openviking-server with VikingBot in a proot container and doubles as the client, so you can start the service, browse viking:// files, and chat from one device.",
+      "descriptionZh": "把闲置的安卓手机变成常驻的 OpenViking 宿主。App 在 proot 容器里跑官方 openviking-server 与 VikingBot，同时作为客户端，可直接启停服务、浏览 viking:// 文件并在手机上对话。",
+      "tags": [
+        "Android",
+        "App",
+        "Self-hosted"
+      ],
+      "tagsZh": [
+        "Android",
+        "App",
+        "自托管"
+      ],
+      "maintainer": "markwhen",
+      "image": "images/projects/openviking-app-android.png"
     },
     {
       "id": "deer-flow",
