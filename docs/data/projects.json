@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-17",
   "projects": [
     {
       "id": "dsh-openviking-expand",
@@ -65,6 +65,29 @@
       ],
       "maintainer": "markwhen",
       "image": "images/projects/openviking-app-android.png"
+    },
+    {
+      "id": "dsh-ov-lens",
+      "name": "OV Lens for DeepSeek Harness",
+      "repository": "gallonp/dsh-ov-lens",
+      "url": "https://github.com/gallonp/dsh-ov-lens",
+      "category": "community",
+      "description": "Add a read-only OpenViking dashboard, VFS L0/L1/L2 explorer, and passive engineering telemetry to DeepSeek Harness. Track Auto-Recall, ov CLI, and MCP calls and latency, cluster read resources without LLM calls, browse viking:// files, and diagnose session capture progress.",
+      "descriptionZh": "为 DeepSeek Harness 提供只读的 OpenViking 看板、viking:// 三层目录浏览与被动运维遥测。可统计 Auto-Recall、ov CLI 与 MCP 调用和耗时，零 LLM 聚类读取资源，浏览 L0/L1/L2 文件并诊断会话捕获进度。",
+      "tags": [
+        "DSH",
+        "Plugin",
+        "Dashboard",
+        "Observability"
+      ],
+      "tagsZh": [
+        "DSH",
+        "插件",
+        "看板",
+        "可观测性"
+      ],
+      "maintainer": "gallonp",
+      "image": "images/projects/dsh-ov-lens.png"
     },
     {
       "id": "deer-flow",
